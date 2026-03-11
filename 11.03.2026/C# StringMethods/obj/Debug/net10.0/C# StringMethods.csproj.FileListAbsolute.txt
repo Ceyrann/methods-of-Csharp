@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\Jeyran Gasimzade C# StringMethods\11.03.2026\C# StringMethods\obj\Debug\net10.0\C# StringMethods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Jeyran Gasimzade C# StringMethods\11.03.2026\C# StringMethods\obj\Debug\net10.0\C# StringMethods.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Jeyran Gasimzade C# StringMethods\11.03.2026\C# StringMethods\obj\Debug\net10.0\C# StringMethods.AssemblyInfo.cs
+C:\Users\User\Desktop\Jeyran Gasimzade C# StringMethods\11.03.2026\C# StringMethods\obj\Debug\net10.0\C# StringMethods.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Jeyran Gasimzade C# StringMethods\11.03.2026\C# StringMethods\bin\Debug\net10.0\C# StringMethods.exe
+C:\Users\User\Desktop\Jeyran Gasimzade C# StringMethods\11.03.2026\C# StringMethods\bin\Debug\net10.0\C# StringMethods.deps.json
+C:\Users\User\Desktop\Jeyran Gasimzade C# StringMethods\11.03.2026\C# StringMethods\bin\Debug\net10.0\C# StringMethods.runtimeconfig.json
+C:\Users\User\Desktop\Jeyran Gasimzade C# StringMethods\11.03.2026\C# StringMethods\bin\Debug\net10.0\C# StringMethods.dll
+C:\Users\User\Desktop\Jeyran Gasimzade C# StringMethods\11.03.2026\C# StringMethods\bin\Debug\net10.0\C# StringMethods.pdb
+C:\Users\User\Desktop\Jeyran Gasimzade C# StringMethods\11.03.2026\C# StringMethods\obj\Debug\net10.0\C# StringMethods.dll
+C:\Users\User\Desktop\Jeyran Gasimzade C# StringMethods\11.03.2026\C# StringMethods\obj\Debug\net10.0\refint\C# StringMethods.dll
+C:\Users\User\Desktop\Jeyran Gasimzade C# StringMethods\11.03.2026\C# StringMethods\obj\Debug\net10.0\C# StringMethods.pdb
+C:\Users\User\Desktop\Jeyran Gasimzade C# StringMethods\11.03.2026\C# StringMethods\obj\Debug\net10.0\C# StringMethods.genruntimeconfig.cache
+C:\Users\User\Desktop\Jeyran Gasimzade C# StringMethods\11.03.2026\C# StringMethods\obj\Debug\net10.0\ref\C# StringMethods.dll
